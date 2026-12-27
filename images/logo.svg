@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="微信情报中心">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f8bc9"/>
+      <stop offset="1" stop-color="#17598b"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3aa8e0"/>
+      <stop offset="1" stop-color="#2675ae"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="3"/>
+  <path d="M56 78c0-17.7 14.3-32 32-32h64c17.7 0 32 14.3 32 32v62c0 17.7-14.3 32-32 32h-40l-34 26c-3.6 2.8-8.8.2-8.8-4.4V172H88c-17.7 0-32-14.3-32-32V78z" fill="#ffffff"/>
+  <rect x="88" y="108" width="16" height="28" rx="6" fill="url(#bar)"/>
+  <rect x="114" y="92" width="16" height="44" rx="6" fill="url(#bar)"/>
+  <rect x="140" y="76" width="16" height="60" rx="6" fill="url(#bar)"/>
+  <circle cx="204" cy="62" r="30" fill="#27c39f" stroke="#ffffff" stroke-width="6"/>
+  <path d="M191 62.5l8.6 8.8 16-16.6" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
